@@ -1,3 +1,10 @@
+Assuming that you are connected to the Omega-XXXX WiFi, password: 12345678, and you enter to SSH or Web to the IP: 
+
+192.168.3.1
+root
+password: onioneer
+
+
 Now let’s connect the Omega to your WiFi network to give it Internet access. We’ll use the wifisetup command to help us.
 
 Enter wifisetup in a terminal and you’ll see the following output:
