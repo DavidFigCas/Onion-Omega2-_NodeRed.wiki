@@ -1,0 +1,1 @@
+This documentation is for the factory reset of the Onion Omega +2, boot from SD memory, RAM memory expansion (with .swap), node-red activation and dashboard. all the information comes from the official Onion documentation and this is just a compilation
