@@ -2,7 +2,8 @@ Now let’s connect the Omega to your WiFi network to give it Internet access. W
 
 Enter wifisetup in a terminal and you’ll see the following output:
 
-root@Omega-2757:/# wifisetup
+root@Omega-2757:/# `wifisetup`
+
 Onion Omega Wifi Setup
 
 Select from the following:
