@@ -19,3 +19,40 @@ First install block-mount:
 `opkg update `
 
 `opkg install block-mount`
+
+**Now generate the device’s fstab entry using block-mount:**
+
+
+`block detect > /etc/config/fstab`
+
+
+Then edit the `/etc/config/fstab` file to enable auto-mounting the /overlay directory:
+
+
+`vi /etc/config/fstab`
+
+
+Look for the line
+
+
+`option target '/mnt/mmcblk0p1'`
+
+
+and change it to:
+
+
+`option target '/overlay'`
+
+
+Then, look for the line:
+
+
+`option enabled '0'`
+
+and change it to
+
+`option enabled '1'`
+
+Save the file and restart the Omega:
+
+`reboot`
