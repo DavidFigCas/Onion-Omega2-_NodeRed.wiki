@@ -39,7 +39,9 @@ Running the `free`  command will show that nothing has changed yet:
 `Mem: 61152 42528 18624 96 11648 `
 
 `-/+ buffers: 30880 30272 Swap: 0 0 0`
+
 **Activate the Swap File**
+
 We’re finally ready to activate the Swap File and actually expand our available memory:
 `swapon /mnt/mmcblk0p1/swap.page`
 
