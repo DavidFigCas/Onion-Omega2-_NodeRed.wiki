@@ -23,11 +23,15 @@ For the purposes of this tutorial, let’s assume the USB device was mounted to 
 
 Now we need to create the file on the USB drive that will be used as the Swap file using the dd utility. This utility is meant to convert, copy, and write files. It is very powerful and writing to an unintended location can severely damage your system. It can potentially be very destructive if used incorrectly. Be extremely careful when using dd! We will run the following dd command:
 
+
 `dd if=/dev/zero of=/mnt/mmcblk0p1/swap.page bs=1M count=1023`
+
 **Setup the Swap File**
+
 Now that the Swap File has been created, we need to tell Linux to setup this file as a swap area:
 `mkswap /mnt/mmcblk0p1/swap.page`
 Running the `free`  command will show that nothing has changed yet:
+
 `root@Omega-1302:~# free `
 
 `total used free shared buffers `
@@ -38,7 +42,9 @@ Running the `free`  command will show that nothing has changed yet:
 **Activate the Swap File**
 We’re finally ready to activate the Swap File and actually expand our available memory:
 `swapon /mnt/mmcblk0p1/swap.page`
+
 Now, when we run free again, we will see that the Swap row is populated:
+
 `root@Omega-1302:~# free `
 
 `total used free shared buffers `
@@ -48,10 +54,13 @@ Now, when we run free again, we will see that the Swap row is populated:
 `-/+ buffers: 30996 30156 `
 
 `Swap: 262140 0 262140`
+
 **Going Further**
+
 It’s a little problematic that the Swap File needs to be activated manually after every boot, so let’s automate this!
 
 **Automatically Mount the USB using Block + Fstab**
+
 
 In order to automatically activate the Swap File, we will need to set up automounting for your USB using a different method than the default tool on the Omega2. The file /etc/fstab contains information on how to automate mounting partitions (like our USB drive).
 
