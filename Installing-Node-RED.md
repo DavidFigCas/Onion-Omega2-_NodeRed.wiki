@@ -13,3 +13,12 @@ in the file `/etc/init.d/nodered`
 To install the stable version use the `**Menu - Manage palette**`  option and search for `node-red-dashboard` , or run the following command in your Node-RED user directory (typically `~/.node-red` ):
 
 `npm i node-red-dashboard`
+
+
+Also is important activate the projects option.
+Edit the file 
+`vi /.node-red/settings.json`
+and change the argument flase for true
+and give access to the root usser at the project directory
+
+chmod 777 projects
